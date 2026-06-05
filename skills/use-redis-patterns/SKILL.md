@@ -1,6 +1,6 @@
 ---
 name: use redis patterns (lock, session, progress)
-description: Use when implementing Redis-based patterns in NestJS. Covers three utilities: distributed lock (prevent parallel execution across nodes), session storage (short-lived key-value with TTL), and progress tracking (report long-running task status to clients).
+description: "Use when implementing Redis-based patterns in NestJS. Covers three utilities: distributed lock (prevent parallel execution across nodes), session storage (short-lived key-value with TTL), and progress tracking (report long-running task status to clients)."
 ---
 
 Three Redis-backed utilities for common async/concurrency scenarios.
